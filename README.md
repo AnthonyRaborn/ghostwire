@@ -24,7 +24,7 @@ curl --proto '=https' --tlsv1.2 -LsSf https://github.com/AnthonyRaborn/ghostwire
 powershell -ExecutionPolicy Bypass -c "irm https://github.com/AnthonyRaborn/ghostwire/releases/latest/download/ghostwire-tui-installer.ps1 | iex"
 ```
 
-With a Rust toolchain (1.88+):
+With a Rust toolchain (1.89+):
 
 ```bash
 cargo install ghostwire-tui

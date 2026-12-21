@@ -9,7 +9,6 @@ use std::io::Cursor;
 use std::time::Duration;
 
 use futures_util::future::join_all;
-use jiff::Timestamp;
 
 use super::http::get_text;
 use super::{Feed, FetchError};
@@ -106,10 +105,7 @@ pub fn parse_feed(text: &str) -> Result<Vec<Headline>, String> {
                 title: e.title?.content,
                 source: source.clone(),
                 link: e.links.first().map(|l| l.href.clone()),
-                published: e
-                    .published
-                    .or(e.updated)
-                    .and_then(|t| Timestamp::from_millisecond(t.timestamp_millis()).ok()),
+                published: e.published.or(e.updated).map(|t| t.timestamp()),
             })
         })
         .collect())
@@ -117,7 +113,7 @@ pub fn parse_feed(text: &str) -> Result<Vec<Headline>, String> {
 
 #[cfg(test)]
 mod tests {
-    use jiff::SignedDuration;
+    use jiff::{SignedDuration, Timestamp};
 
     use super::*;
 
