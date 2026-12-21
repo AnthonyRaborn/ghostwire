@@ -6,6 +6,20 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The minimum supported Rust version is now 1.89, which feed-rs 3.1 needs (through
+  uuid).
+- Updated feed-rs to 3.1, which uses jiff for entry dates, so chrono is gone from the
+  dependency tree and the audit no longer needs to ignore its unmaintained advisory.
+  Also updated windows-sys to 0.101, clap, jiff, tokio, toml, and other crates.
+
+### Security
+
+- Updated serde_json to 1.0.157 for RUSTSEC-2026-0649, -0650, and -0659 (unvalidated
+  `RawValue`, a stack overflow on deeply nested input, and a non-UTF-8 error message).
+  Cached readings and several feeds are parsed with serde_json.
+
 ## [1.1.0] — DAYBREAK
 
 ### Added
