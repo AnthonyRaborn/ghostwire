@@ -8,9 +8,10 @@ use crate::ui::text::fit;
 const TICKER_ERROR_WIDTH: usize = 32;
 
 pub const RIG: &str = "GHOSTWIRE";
-/// This release's codename. v1.1.0's is for the sunrise the terminator map now counts
-/// down to (v1.0.0 was ZERO-DAY, hacker slang for "day one").
-pub const CODENAME: &str = "DAYBREAK";
+/// This release's codename. v1.2.0 is a hardening release, so the rig bolts the door
+/// (v1.1.0 was DAYBREAK, for the sunrise the terminator map counts down to, and v1.0.0
+/// was ZERO-DAY, hacker slang for "day one").
+pub const CODENAME: &str = "DEADBOLT";
 pub const CONSTRUCT: &str = "CONSTRUCT // SIMULATED FEEDS";
 pub const KEYS_GRID: &str =
     "[1-6] dive  [space] next  [p] hold  [r] re-breach  [?] help  [q] jack out";
