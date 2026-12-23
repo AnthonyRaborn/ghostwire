@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.2.0] — DEADBOLT
+
 ### Changed
 
 - The minimum supported Rust version is now 1.89, which feed-rs 3.1 needs (through
@@ -113,6 +115,7 @@ First release.
 - 24-bit color with an automatic 256-color fallback.
 - Configurable rig name (`[rig] shortname` / `number`).
 
-[Unreleased]: https://github.com/AnthonyRaborn/ghostwire/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/AnthonyRaborn/ghostwire/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/AnthonyRaborn/ghostwire/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/AnthonyRaborn/ghostwire/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/AnthonyRaborn/ghostwire/releases/tag/v1.0.0
